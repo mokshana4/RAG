@@ -1,0 +1,195 @@
+=====================================================
+CORRELATION VS COVARIANCE (DETAILED NOTES)
+=====================================================
+
+1. INTRODUCTION
+-----------------------------------------------------
+In statistics, we often study how two variables are related.
+
+Example:
+- Height and weight
+- Study hours and marks
+- Income and spending
+
+Two important measures:
+1. Covariance → direction of relationship
+2. Correlation → strength + direction of relationship
+
+=====================================================
+
+2. COVARIANCE
+=====================================================
+
+Definition:
+Covariance measures how two random variables change together.
+
+Mathematical Idea:
+If X increases and Y also increases → positive covariance
+If X increases and Y decreases → negative covariance
+
+-----------------------------------------------------
+
+Formula:
+
+Population covariance:
+Cov(X, Y) = Σ (Xi - X̄)(Yi - Ȳ) / n
+
+Sample covariance:
+Cov(X, Y) = Σ (Xi - X̄)(Yi - Ȳ) / (n - 1)
+
+-----------------------------------------------------
+
+Intuition:
+- Measures joint variability
+- Shows direction of relationship
+
+-----------------------------------------------------
+
+Properties of Covariance:
+1. Cov(X, X) = Variance of X
+2. Cov(X, Y) = Cov(Y, X)
+3. If X and Y are independent → Cov(X, Y) = 0 (but reverse not always true)
+4. Sensitive to scale (units matter)
+
+-----------------------------------------------------
+
+Limitations:
+- Hard to interpret magnitude
+- Depends on units (kg, cm, etc.)
+- Not standardized
+
+Example:
+Height (cm) and weight (kg) → covariance changes if units change to meters
+
+=====================================================
+
+3. CORRELATION
+=====================================================
+
+Definition:
+Correlation measures the strength and direction of a linear relationship between two variables.
+
+-----------------------------------------------------
+
+Formula (Pearson Correlation):
+
+r = Cov(X, Y) / (σX * σY)
+
+Where:
+σX = standard deviation of X
+σY = standard deviation of Y
+
+-----------------------------------------------------
+
+Range:
+- +1 → perfect positive linear relationship
+- 0 → no linear relationship
+- -1 → perfect negative linear relationship
+
+-----------------------------------------------------
+
+Types of Correlation:
+1. Positive correlation → both increase together
+2. Negative correlation → one increases, other decreases
+3. Zero correlation → no linear relation
+
+-----------------------------------------------------
+
+Properties:
+1. Unit-free (dimensionless)
+2. Always between -1 and +1
+3. Symmetric: r(X,Y) = r(Y,X)
+4. Independent of scale (changing units does not affect r)
+
+-----------------------------------------------------
+
+Interpretation Guide:
+| Value of r | Meaning                  |
+|------------|--------------------------|
+| 0.8 to 1   | Strong positive          |
+| 0.5 to 0.8 | Moderate positive        |
+| 0.2 to 0.5 | Weak positive            |
+| 0          | No linear relationship   |
+| -0.2 to -1 | Negative relationship    |
+
+=====================================================
+
+4. KEY DIFFERENCES
+=====================================================
+
+| Feature        | Covariance                     | Correlation                  |
+|----------------|--------------------------------|------------------------------|
+| Meaning        | Direction of relationship     | Strength + direction         |
+| Units          | Has units                    | Unitless                     |
+| Range          | -∞ to +∞                     | -1 to +1                    |
+| Standardized   | No                            | Yes                          |
+| Interpretation | Difficult                     | Easy                         |
+| Use            | Theoretical/statistical work  | Data analysis & ML          |
+
+=====================================================
+
+5. RELATIONSHIP BETWEEN THEM
+=====================================================
+
+Correlation is derived from covariance:
+
+r = Cov(X, Y) / (σX × σY)
+
+So:
+- Covariance = raw relationship
+- Correlation = normalized relationship
+
+=====================================================
+
+6. GEOMETRIC INTUITION
+=====================================================
+
+Think of data points on a graph:
+
+- If points slope upward → positive relationship
+- If downward → negative relationship
+- If scattered randomly → zero correlation
+
+Correlation measures how tightly points follow a line.
+
+=====================================================
+
+7. REAL-LIFE EXAMPLES
+=====================================================
+
+Positive correlation:
+- Study time ↔ marks
+- Height ↔ weight
+- Temperature ↔ ice cream sales
+
+Negative correlation:
+- Speed ↔ travel time
+- Price ↔ demand
+
+Zero correlation:
+- Shoe size ↔ IQ
+- Roll number ↔ marks
+
+=====================================================
+
+8. IMPORTANT NOTE
+=====================================================
+
+- Correlation does NOT imply causation.
+Example:
+Ice cream sales and drowning cases are correlated
+BUT both depend on temperature, not each other.
+
+=====================================================
+
+9. SUMMARY
+=====================================================
+
+- Covariance tells direction of relationship
+- Correlation tells strength and direction
+- Correlation is standardized version of covariance
+- Correlation is more useful in data science and ML
+
+=====================================================
+END OF NOTES
+=====================================================

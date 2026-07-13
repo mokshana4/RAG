@@ -1,0 +1,43 @@
+# Core LLM APIs
+openai
+mistralai
+
+# LangChain ecosystem (RAG framework)
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-mistralai
+
+# Vector Database
+chromadb
+
+# Embeddings models
+sentence-transformers
+
+# Document loading & processing (RAG ingestion)
+pypdf
+unstructured
+python-docx
+
+# Text splitting & token handling
+tiktoken
+
+# Environment variables
+python-dotenv
+
+# Data handling
+numpy
+pandas
+
+# Optional but commonly used in RAG apps
+fastapi
+uvicorn
+streamlit
+
+# Output validation / structured data
+pydantic
+
+# Useful utilities
+requests
+rich
